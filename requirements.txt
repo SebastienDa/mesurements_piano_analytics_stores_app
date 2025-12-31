@@ -1,0 +1,6 @@
+pandas
+google-generativeai
+google-play-scraper
+requests
+python-dotenv
+pydantic
